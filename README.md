@@ -11,7 +11,7 @@
 ---
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 20px; color: white; text-align: center;">
-<img src="https://github.com/Tezere.png" width="200" height="200" style="border-radius: 50%;"/>
+<img src="https://github.com/Tezere865.png" width="200" height="200" style="border-radius: 50%;"/>
 <h1>Tezere :zap:</h1>
 <p><strong>17 ans | 2ème CIEL Cyber-sécurité | MineTost Studio</strong></p>
 </div>
