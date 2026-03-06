@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Tezere865/Tezere865** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Banner](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Salut!+Je+suis+Tezere...;Developpeur+Cybersecurite;17+ans+%7C+2eme+CIEL;Plugins+MC+%7C+Bots+Discord)
 
-Here are some ideas to get you started:
+![https://komarev.com/ghpvc/?username=Tezere&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Tezere&label=Profile%20views&color=0e75b6&style=flat)
+[![Followers](https://img.shields.io/github/followers/Tezere?label=Followers&style=social)](https://github.com/Tezere)
+[![Stars](https://img.shields.io/github/stars/Tezere?label=Stars&style=social)](https://github.com/Tezere)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; border-radius: 20px; color: white; text-align: center;">
+<img src="https://github.com/Tezere.png" width="200" height="200" style="border-radius: 50%;"/>
+<h1>Tezere :zap:</h1>
+<p><strong>17 ans | 2ème CIEL Cyber-sécurité | MineTost Studio</strong></p>
+</div>
+
+```python
+"use creativity"
+import { CyberDev } from "france"
+
+new CyberDev({
+  name: "Tezere",
+  age: 17,
+  skills: ["CyberSec", "Minecraft Plugins", "Discord Bots", "DDoS Protection"],
+  dyslexie: True  # Pas un bug !
+}).deploy()
