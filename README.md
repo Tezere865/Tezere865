@@ -2,7 +2,7 @@
 
 ![Banner](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Salut!+Je+suis+Tezere...;Developpeur+Cybersecurite;17+ans+%7C+2eme+CIEL;Plugins+MC+%7C+Bots+Discord)
 
-![https://komarev.com/ghpvc/?username=Tezere&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Tezere&label=Profile%20views&color=0e75b6&style=flat)
+![https://komarev.com/ghpvc/?username=Tezere&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Tezere865&label=Profile%20views&color=0e75b6&style=flat)
 [![Followers](https://img.shields.io/github/followers/Tezere?label=Followers&style=social)](https://github.com/Tezere)
 [![Stars](https://img.shields.io/github/stars/Tezere?label=Stars&style=social)](https://github.com/Tezere)
 
